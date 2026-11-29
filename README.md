@@ -4,7 +4,7 @@
 
 O **Farol** traduz o monitoramento profissional de redes e cibersegurança defensiva para uma interface acessível a microempresas, escolas, clínicas e residências, mantendo a engenharia técnica disponível para profissionais de TI.
 
-> **Acesso à demonstração ao vivo:** [Abrir Plataforma Farol](https://farol-painel.ai.studio/)
+> **Acesso à demonstração ao vivo:** [Abrir Plataforma Farol](https://farol-net.vercel.app/)
 
 ---
 
